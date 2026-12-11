@@ -1,0 +1,13 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+pandas
+numpy
+pydantic>=2
+langgraph
+langchain
+langchain-core
+langchain-openai
+langchain-text-splitters
+openai
+yfinance
+akshare
+tushare
